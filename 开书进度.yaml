@@ -17,7 +17,7 @@ approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到�
 steps:
   1a: {book_index: {status: done, note: "Book/Work 已齐，Book 仍挂多个原图资源，是否清理等 A11/用户定"}}
   1b: {ws_repo: {status: done, on: 2026-12-04}, db_init: {status: done}, code_k1: {status: skipped, note: "先用组层，试跑后要改卷题锚再出"}, jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo"}}
-  1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,08,22；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "全书 39 册页表 r001＋页面范围旁车；12-07 补 35 册（拆页表与先行册同法，窄条 0；册 yaml 页型未逐页核）"}, cos_tier: {status: done, note: "12-07 全书 39 册 1600 宽 1-bit WebP 上传、cos-check 过（--iou-min 0.87，按本书 cos_iou_min）"}}
+  1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,08,22；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "全书 39 册页表 r001＋页面范围旁车；12-07 补 35 册（拆页表与先行册同法，窄条 0；册 yaml 页型未逐页核）"}, cos_tier: {status: done, note: "12-07 全书 39 册 1600 宽 1-bit WebP 上传、cos-check 过（--iou-min 0.87，按本书 cos_iou_min；册 15 一张 0761c 墨迹 IoU 0.869，摆位 0.996，用 0.85 抽 20 张复查过）"}}
   1d: {reference: {status: done}, corpus_pins: {status: done, note: "先行册 808/818 页钉位（98.8%）；12-07 全书重出整理本（页钉位 7716/7808、layout_slots 59834），全书 39 册钉 b37+v2，已推中心库"}}
   1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
   1f:
