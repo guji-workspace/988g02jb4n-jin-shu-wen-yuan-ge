@@ -17,3 +17,4 @@ __pycache__/
 reports/
 # 本机耗时记录
 perf/
+seg-check/

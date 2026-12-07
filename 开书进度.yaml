@@ -11,7 +11,7 @@ source:
   files: ["Commons 文淵閣四庫全書 0255、0256冊.djvu"]
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/js_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
-pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: "b37+书库v2（12-07 全书重出，先行册内容不变）", code: null}
+pins: {cv: "0.10.36（册 02、22；01、08 待重跑，yaml 暂仍 0.10.31）", groups: "wenyuange@11（12-07 升）", corpus: "总号 3 = b38+书库v2（01/02/08/22）", code: null}
 glyph_borrow: [glyphlib-wyg-v1]
 approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "Sheldon 2026-12-07 放行（推中心库、登记 R2、传 COS 全都同意）"}
 steps:
@@ -26,6 +26,8 @@ steps:
       note: "12-07 账号 B 本机沙箱：cv v0.10.31 检出＋guji_default，借 glyphlib-wyg-v1，auto_backfill／online_lists 关，不存包、不推库；无人裁事件"
       runs:
         "01": {pages: 202, cells: 21149, admit_rate: 96.74%, body_rate: 96.87%, pending: 689, no_align_pages: 0, seg_check_cols: 209, note: "卷首目录 p43–84 放行 77.6%，占待审 459；其余页 98.8%"}
+      "02": {pages: 225, cells: 35810, pending: 222, pending_rate: "0.62%", note: "12-07 云端正式整册跑，cv0.10.36+wenyuange@11+corpus3，已存包并标 main；seg check 82 列待处理（未出待审页）"}
+      "22": {pages: 182, cells: 28468, pending: 288, pending_rate: "1.0%", note: "同上，已标 main；seg check 151 列待处理"}
     glyph_review: {status: pending}
     book_text_entry: {status: pending}
 
