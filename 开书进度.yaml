@@ -22,17 +22,20 @@ steps:
   1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
   1f:
     borrow_run:
-      status: partial
+      status: done
       note: "12-07 账号 B 本机沙箱：cv v0.10.31 检出＋guji_default，借 glyphlib-wyg-v1，auto_backfill／online_lists 关，不存包、不推库；无人裁事件"
       runs:
         "01": {pages: 202, cells: 21149, admit_rate: 96.74%, body_rate: 96.87%, pending: 689, no_align_pages: 0, seg_check_cols: 209, note: "卷首目录 p43–84 放行 77.6%，占待审 459；其余页 98.8%"}
       "02": {pages: 225, cells: 35810, pending: 222, pending_rate: "0.62%", note: "12-07 云端正式整册跑，cv0.10.36+wenyuange@11+corpus3，已存包并标 main；seg check 82 列待处理（未出待审页）"}
       "22": {pages: 182, cells: 28468, pending: 288, pending_rate: "1.0%", note: "同上，已标 main；seg check 151 列待处理"}
+        "02": {pages: 225, cells: 35808, admit_rate: 99.38%, body_rate: 99.38%, pending: 223, no_align_pages: 0, seg_check_cols: 54}
+        "08": {pages: 209, cells: 31061, admit_rate: 99.42%, body_rate: 99.42%, pending: 180, no_align_pages: 0, seg_check_cols: 19}
+        "22": {pages: 182, cells: 28315, admit_rate: 98.82%, body_rate: 98.82%, pending: 335, no_align_pages: 0, seg_check_cols: 154}
     glyph_review: {status: pending}
     book_text_entry: {status: pending}
 
 dashboard:
   as_of: 2026-12-07
-  now: "先行册借库首跑（沙箱）完成 01；02、08、22 排队；册 01 放行 96.7%、正文页 96.9%，过第一步出口放行线"
+  now: "先行册借库首跑（沙箱）四册全完：01 96.7%、02 99.4%、08 99.4%、22 98.8%，都过第一步出口放行线；全书 39 册已登记、钉号、传 COS"
   next: "卷首目录页（册 01 p43–84）声明页型或写 row_segment.blank_column_grid 后重切；首批人审（四种快审页）；人审入库后重跑"
   block: "推人裁／产物包、标 main 要用户点头；新登记 35 册页型（目录、职名、卷题短列页）还没声明"
