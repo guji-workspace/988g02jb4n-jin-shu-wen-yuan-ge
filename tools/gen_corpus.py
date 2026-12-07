@@ -1,7 +1,7 @@
 """三部书通用：殆知阁 jsonl → 逐列整理本 + 页钉位（汉书 make_witness / make_page_pins 的参数化版）。
 用法: gen_corpus.py <key> <输出目录(书仓/corpus)>   key ∈ hhs sgz js"""
 import sys, json, re, os
-sys.path.insert(0, '/home/user/open-guji-cv/scripts')
+sys.path.insert(0, os.environ.get('CV_SCRIPTS', '/home/user/open-guji-cv/scripts'))
 from dzg_import import column_line
 W = '/home/user/work'
 CFG = {

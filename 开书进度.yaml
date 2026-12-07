@@ -5,20 +5,20 @@ title: 晉書（欽定四庫全書文淵閣本）
 ws_repo: guji-workspace/988g02jb4n-jin-shu-wen-yuan-ge
 project: WYG 文渊阁
 goal: 体检（1a–1e）；用户 2026-12-04 定：二十四史除汉书外全开书，只做到体检
-vols: {total: 39, registered: "01,02,08,22", pages: 818}
+vols: {total: 39, registered: "全书 01–39（12-07 账号 B 补 35 册）", pages: 1970, pages_note: "djvu 页数，0255＋0256 册；先行册 01,02,08,22 拆出 818 张半叶图"}
 source:
   root: commons
   files: ["Commons 文淵閣四庫全書 0255、0256冊.djvu"]
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/js_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
-pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: "b37+书库v1", code: null}
+pins: {cv: "0.10.31", groups: "wenyuange@7", corpus: "b37+书库v2（12-07 全书重出，先行册内容不变）", code: null}
 glyph_borrow: [glyphlib-wyg-v1]
-approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "未授权，没做"}
+approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "Sheldon 2026-12-07 放行（推中心库、登记 R2、传 COS 全都同意）"}
 steps:
   1a: {book_index: {status: done, note: "Book/Work 已齐，Book 仍挂多个原图资源，是否清理等 A11/用户定"}}
   1b: {ws_repo: {status: done, on: 2026-12-04}, db_init: {status: done}, code_k1: {status: skipped, note: "先用组层，试跑后要改卷题锚再出"}, jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo"}}
-  1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,08,22；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "先行册，页表 r001＋页面范围旁车"}, cos_tier: {status: pending, note: "1600 宽试压出图过闸（册 02 均 91KB），未上传，对外发布要另问"}}
-  1d: {reference: {status: done}, corpus_pins: {status: done, note: "808/818 页钉位（98.8%）"}}
+  1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,08,22；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "全书 39 册页表 r001＋页面范围旁车；12-07 补 35 册（拆页表与先行册同法，窄条 0；册 yaml 页型未逐页核）"}, cos_tier: {status: done, note: "12-07 全书 39 册 1600 宽 1-bit WebP 上传、cos-check 过（--iou-min 0.87，按本书 cos_iou_min）"}}
+  1d: {reference: {status: done}, corpus_pins: {status: done, note: "先行册 808/818 页钉位（98.8%）；12-07 全书重出整理本（页钉位 7716/7808、layout_slots 59834），全书 39 册钉 b37+v2，已推中心库"}}
   1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
   1f:
     borrow_run:
@@ -33,4 +33,4 @@ dashboard:
   as_of: 2026-12-07
   now: "先行册借库首跑（沙箱）完成 01；02、08、22 排队；册 01 放行 96.7%、正文页 96.9%，过第一步出口放行线"
   next: "卷首目录页（册 01 p43–84）声明页型或写 row_segment.blank_column_grid 后重切；首批人审（四种快审页）；人审入库后重跑"
-  block: "推人裁／产物包、标 main、COS 书影上传要用户点头"
+  block: "推人裁／产物包、标 main 要用户点头；新登记 35 册页型（目录、职名、卷题短列页）还没声明"
