@@ -20,4 +20,17 @@ steps:
   1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,08,22；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "先行册，页表 r001＋页面范围旁车"}, cos_tier: {status: pending, note: "1600 宽试压出图过闸（册 02 均 91KB），未上传，对外发布要另问"}}
   1d: {reference: {status: done}, corpus_pins: {status: done, note: "808/818 页钉位（98.8%）"}}
   1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
-  1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}
+  1f:
+    borrow_run:
+      status: partial
+      note: "12-07 账号 B 本机沙箱：cv v0.10.31 检出＋guji_default，借 glyphlib-wyg-v1，auto_backfill／online_lists 关，不存包、不推库；无人裁事件"
+      runs:
+        "01": {pages: 202, cells: 21149, admit_rate: 96.74%, body_rate: 96.87%, pending: 689, no_align_pages: 0, seg_check_cols: 209, note: "卷首目录 p43–84 放行 77.6%，占待审 459；其余页 98.8%"}
+    glyph_review: {status: pending}
+    book_text_entry: {status: pending}
+
+dashboard:
+  as_of: 2026-12-07
+  now: "先行册借库首跑（沙箱）完成 01；02、08、22 排队；册 01 放行 96.7%、正文页 96.9%，过第一步出口放行线"
+  next: "卷首目录页（册 01 p43–84）声明页型或写 row_segment.blank_column_grid 后重切；首批人审（四种快审页）；人审入库后重跑"
+  block: "推人裁／产物包、标 main、COS 书影上传要用户点头"
